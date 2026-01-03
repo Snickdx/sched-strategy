@@ -1,0 +1,46 @@
+{
+  "strategy": "preference_based",
+  "description": "Assign shifts based on staff preferences for days, times, and locations",
+  "preferences": [
+    {
+      "staff_email": "alice@example.com",
+      "preferred_days": ["Monday", "Tuesday", "Friday"],
+      "preferred_locations": ["Main Office"],
+      "preferred_start_time": "08:00:00",
+      "preferred_end_time": "16:00:00",
+      "priority_level": 5
+    },
+    {
+      "staff_email": "bob@example.com",
+      "preferred_days": ["Friday", "Saturday"],
+      "preferred_locations": ["Main Office", "Branch Office"],
+      "preferred_start_time": "08:00:00",
+      "preferred_end_time": "16:00:00",
+      "priority_level": 4
+    },
+    {
+      "staff_email": "carol@example.com",
+      "preferred_days": ["Friday", "Saturday"],
+      "preferred_locations": ["Main Office"],
+      "preferred_start_time": "16:00:00",
+      "preferred_end_time": "00:00:00",
+      "priority_level": 5
+    },
+    {
+      "staff_email": "david@example.com",
+      "preferred_days": ["Friday"],
+      "preferred_locations": ["Main Office"],
+      "preferred_start_time": "16:00:00",
+      "preferred_end_time": "00:00:00",
+      "priority_level": 3
+    },
+    {
+      "staff_email": "eve@example.com",
+      "preferred_days": ["Saturday", "Sunday"],
+      "preferred_locations": ["Branch Office"],
+      "preferred_start_time": "09:00:00",
+      "preferred_end_time": "17:00:00",
+      "priority_level": 5
+    }
+  ]
+}

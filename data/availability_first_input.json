@@ -1,0 +1,48 @@
+{
+  "strategy": "availability_first",
+  "description": "Assign shifts based on explicit staff availability",
+  "availabilities": [
+    {
+      "staff_email": "alice@example.com",
+      "day_of_week": "Friday",
+      "start_time": "08:00:00",
+      "end_time": "16:00:00",
+      "location": "Main Office"
+    },
+    {
+      "staff_email": "bob@example.com",
+      "day_of_week": "Friday",
+      "start_time": "08:00:00",
+      "end_time": "16:00:00",
+      "location": "Main Office"
+    },
+    {
+      "staff_email": "carol@example.com",
+      "day_of_week": "Friday",
+      "start_time": "16:00:00",
+      "end_time": "00:00:00",
+      "location": "Main Office"
+    },
+    {
+      "staff_email": "david@example.com",
+      "day_of_week": "Friday",
+      "start_time": "16:00:00",
+      "end_time": "00:00:00",
+      "location": "Main Office"
+    },
+    {
+      "staff_email": "eve@example.com",
+      "day_of_week": "Saturday",
+      "start_time": "09:00:00",
+      "end_time": "17:00:00",
+      "location": "Branch Office"
+    },
+    {
+      "staff_email": "alice@example.com",
+      "day_of_week": "Saturday",
+      "start_time": "09:00:00",
+      "end_time": "17:00:00",
+      "location": "Branch Office"
+    }
+  ]
+}

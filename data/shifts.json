@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Morning Shift",
+    "location": "Main Office",
+    "start_time": "2026-01-10 08:00:00",
+    "end_time": "2026-01-10 16:00:00",
+    "required_staff_count": 3
+  },
+  {
+    "title": "Evening Shift",
+    "location": "Main Office",
+    "start_time": "2026-01-10 16:00:00",
+    "end_time": "2026-01-11 00:00:00",
+    "required_staff_count": 2
+  },
+  {
+    "title": "Weekend Shift",
+    "location": "Branch Office",
+    "start_time": "2026-01-11 09:00:00",
+    "end_time": "2026-01-11 17:00:00",
+    "required_staff_count": 2
+  }
+]

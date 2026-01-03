@@ -1,0 +1,54 @@
+{
+  "strategy": "opt_in_bidding",
+  "description": "Staff bid on shifts with bid amounts - highest bidders get assigned",
+  "bids": [
+    {
+      "staff_email": "alice@example.com",
+      "shift_title": "Morning Shift",
+      "bid_amount": 50.00,
+      "notes": "Prefer morning shifts"
+    },
+    {
+      "staff_email": "bob@example.com",
+      "shift_title": "Morning Shift",
+      "bid_amount": 75.00,
+      "notes": "Want to work mornings"
+    },
+    {
+      "staff_email": "carol@example.com",
+      "shift_title": "Morning Shift",
+      "bid_amount": 60.00,
+      "notes": "Available for morning"
+    },
+    {
+      "staff_email": "david@example.com",
+      "shift_title": "Morning Shift",
+      "bid_amount": 40.00,
+      "notes": "Can work if needed"
+    },
+    {
+      "staff_email": "carol@example.com",
+      "shift_title": "Evening Shift",
+      "bid_amount": 80.00,
+      "notes": "Prefer evening shifts"
+    },
+    {
+      "staff_email": "david@example.com",
+      "shift_title": "Evening Shift",
+      "bid_amount": 70.00,
+      "notes": "Evening works for me"
+    },
+    {
+      "staff_email": "eve@example.com",
+      "shift_title": "Weekend Shift",
+      "bid_amount": 100.00,
+      "notes": "Love weekends!"
+    },
+    {
+      "staff_email": "alice@example.com",
+      "shift_title": "Weekend Shift",
+      "bid_amount": 90.00,
+      "notes": "Weekends are great"
+    }
+  ]
+}
